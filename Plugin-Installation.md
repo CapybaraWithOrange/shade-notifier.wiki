@@ -1,5 +1,5 @@
 # Download
-1. Download the latest [release](https://github.com/CapybaraWithOrange/shade-notifier/releases/tag/shade-notifier-v1.0.0.tar.gz)
+1. Download the latest [release](https://github.com/CapybaraWithOrange/shade-notifier/releases)
 2. Extract the tar file
 
 # Browser
