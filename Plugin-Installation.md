@@ -7,8 +7,9 @@
 Click on:
 1. "Extensions"
 2. "Manage extensions"
-3. "Load unpacked"
-4. The un-tar-ed folder `shade-notifier-<version>/shade-notifier`
+3. "Developer Mode" ON
+4. "Load unpacked"
+5. The un-tar-ed folder `shade-notifier-<version>/shade-notifier`
 
 >gif
 
